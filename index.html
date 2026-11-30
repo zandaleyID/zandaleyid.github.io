@@ -40,7 +40,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .bg-lilac{background:var(--lilac)}.bg-peach{background:var(--peach)}.bg-sage{background:var(--sage)}.bg-sky{background:var(--sky)}.bg-butter{background:var(--butter)}.bg-rose{background:var(--rose)}
 
 /* nav */
-.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:28px;flex-wrap:wrap}
+.nav{display:flex;justify-content:flex-start;align-items:center;gap:16px;padding-block:28px;flex-wrap:wrap}
 .brand{font-family:var(--display);font-weight:600;font-size:1.3rem;text-decoration:none}
 .links{display:flex;gap:28px;flex-wrap:wrap}
 .links a{text-decoration:none;color:var(--muted);font-weight:500;font-size:1rem}
@@ -405,6 +405,7 @@ ul.pts.lg{font-size:1.05rem;gap:10px}
 }
 @media (prefers-reduced-motion:reduce){.down{animation:none}}
 
+@media (min-width:761px){.nav{justify-content:flex-end}}
 [data-page]{display:none}
 [data-page].active{display:block}
 footer{padding-block:32px 48px;color:var(--muted);font-size:.9rem}
@@ -434,7 +435,6 @@ footer{padding-block:32px 48px;color:var(--muted);font-size:.9rem}
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
   <nav class="nav" aria-label="Main">
-    <a class="brand" href="#home">Zandaley Bothma</a>
     <div class="navr">
       <div class="links">
         <a href="#work">Work</a>
